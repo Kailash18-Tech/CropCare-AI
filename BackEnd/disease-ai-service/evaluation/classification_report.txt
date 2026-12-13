@@ -1,0 +1,11 @@
+                     precision    recall  f1-score   support
+
+            Healthy       0.92      0.97      0.94       454
+         Rice Blast       0.87      0.95      0.91        63
+Tomato Early Blight       0.94      0.92      0.93       150
+ Tomato Late Blight       0.97      0.95      0.96       285
+         Wheat Rust       0.97      0.93      0.95       442
+
+           accuracy                           0.95      1394
+          macro avg       0.93      0.94      0.94      1394
+       weighted avg       0.95      0.95      0.95      1394

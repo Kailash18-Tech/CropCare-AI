@@ -1,0 +1,12 @@
+{
+  "image_size": [224, 224],
+  "batch_size": 32,
+  "seed": 42,
+  "phase1_epochs": 10,
+  "phase2_epochs": 10,
+  "learning_rate": 0.001,
+  "fine_tune_learning_rate": 0.00001,
+  "dropout": 0.3,
+  "num_classes": 5,
+  "weak_class_f1_threshold": 0.80
+}

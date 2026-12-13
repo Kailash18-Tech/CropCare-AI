@@ -1,0 +1,21 @@
+{
+  "total_files_scanned": 9604,
+  "valid_images": 9291,
+  "invalid_images": 0,
+  "unsupported_files": 0,
+  "unknown_classes": 2,
+  "duplicates_dropped": 313,
+  "per_class_counts": {
+    "Rice Blast": 420,
+    "Healthy": 3028,
+    "Wheat Rust": 2942,
+    "Tomato Early Blight": 1000,
+    "Tomato Late Blight": 1901
+  },
+  "rejected_files": [],
+  "warnings": [
+    "Folder 'rice' has no mapping. Skipping 1 files.",
+    "Folder 'wheat' has no mapping. Skipping 0 files.",
+    "Folder 'tomato' has no mapping. Skipping 1 files."
+  ]
+}

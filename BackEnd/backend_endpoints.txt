@@ -1,0 +1,95 @@
+@RequestMapping("/api/reports")
+    @PostMapping
+    @GetMapping("/{id}")
+    @GetMapping
+    @GetMapping("/farmer/{farmerId}")
+    @GetMapping("/statistics")
+    @DeleteMapping("/{id}")
+@RequestMapping("/api")
+    @PostMapping("/farmers/{farmerId}/lands")
+    @GetMapping("/farmers/{farmerId}/lands")
+    @GetMapping("/lands/{landId}")
+    @PutMapping("/lands/{landId}")
+    @DeleteMapping("/lands/{landId}")
+@RequestMapping("/api/farmers")
+    @PostMapping
+    @GetMapping
+    @GetMapping("/{farmerId}")
+    @GetMapping("/user/{userId}")
+    @PutMapping("/{farmerId}")
+    @DeleteMapping("/{farmerId}")
+@RequestMapping("/api")
+    @PostMapping("/farmers/{farmerId}/lands/{landId}/crops")
+    @GetMapping("/lands/{landId}/crops")
+    @GetMapping("/farmers/{farmerId}/crops")
+    @GetMapping("/crops/{cropId}")
+    @PutMapping("/crops/{cropId}")
+    @DeleteMapping("/crops/{cropId}")
+@RequestMapping("/api/schemes/bookmarks")
+    @PostMapping
+    @GetMapping("/{farmerId}")
+    @GetMapping("/{farmerId}/{schemeId}")
+    @DeleteMapping("/{farmerId}/{schemeId}")
+@RequestMapping("/api/schemes")
+    @PostMapping
+    @GetMapping
+    @GetMapping("/active")
+    @GetMapping("/search")
+    @GetMapping("/category/{category}")
+    @GetMapping("/state/{state}")
+    @GetMapping("/{schemeId}")
+    @PutMapping("/{schemeId}")
+    @DeleteMapping("/{schemeId}")
+@RequestMapping("/api/notifications")
+    @PostMapping("/send-all")
+    @GetMapping("/farmer")
+    @GetMapping("/sent/{senderId}")
+@RequestMapping("/api/seed-labs")
+    @PostMapping
+    @GetMapping
+    @GetMapping("/{id}")
+    @GetMapping("/district/{district}")
+    @GetMapping("/active")
+    @GetMapping("/active/district/{district}")
+    @PutMapping("/{id}")
+    @DeleteMapping("/{id}")
+@RequestMapping("/api/diseases/alerts")
+    @GetMapping
+    @GetMapping("/district/{district}")
+    @PostMapping
+@RequestMapping("/api/diseases")
+    @GetMapping
+    @GetMapping("/{id}")
+    @GetMapping("/crop/{cropName}")
+@RequestMapping("/api/diseases/reports")
+    @PostMapping
+    @GetMapping("/farmer/{farmerId}")
+    @GetMapping("/{id}")
+@RequestMapping("/api/diseases")
+    @PostMapping(
+@RequestMapping("/api/weather")
+    @GetMapping
+@RequestMapping("/api/mandi")
+    @GetMapping("/markets")
+    @GetMapping("/prices/current")
+    @GetMapping("/prices/history")
+@RequestMapping("/api/soil")
+    @PostMapping
+    @GetMapping
+    @GetMapping("/crops/{soilType}")
+    @GetMapping("/{id}")
+    @GetMapping("/farmer/{farmerId}")
+    @GetMapping("/land/{landId}")
+    @PutMapping("/{id}")
+    @DeleteMapping("/{id}")
+@RequestMapping("/api/users")
+    @GetMapping("/{userId}")
+    @GetMapping("/email/{email}")
+    @PostMapping
+    @PutMapping("/{userId}")
+    @DeleteMapping("/{userId}")
+@RequestMapping("/api/auth")
+    @GetMapping("/test")
+    @PostMapping("/register")
+    @PostMapping("/login")
+    @GetMapping("/me")

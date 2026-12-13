@@ -1,0 +1,87 @@
+{
+  "modelVersion": "1.0.0",
+  "timestamp": "2026-08-16T21:35:22.586160",
+  "architecture": "EfficientNetB0",
+  "inputSize": "224x224",
+  "classes": 5,
+  "classNames": [
+    "Healthy",
+    "Rice Blast",
+    "Tomato Early Blight",
+    "Tomato Late Blight",
+    "Wheat Rust"
+  ],
+  "classIndexMapping": {
+    "0": "Healthy",
+    "1": "Rice Blast",
+    "2": "Tomato Early Blight",
+    "3": "Tomato Late Blight",
+    "4": "Wheat Rust"
+  },
+  "framework": "TensorFlow 2.20.0",
+  "pythonVersion": "3.9.6",
+  "trainingSeed": 42,
+  "classWeights": {
+    "Healthy": 0.6137800849457291,
+    "Rice Blast": 4.423809523809524,
+    "Tomato Early Blight": 1.858,
+    "Tomato Late Blight": 0.977160030052592,
+    "Wheat Rust": 0.631665857212239
+  },
+  "trainingConfig": {
+    "image_size": [
+      224,
+      224
+    ],
+    "batch_size": 32,
+    "seed": 42,
+    "phase1_epochs": 10,
+    "phase2_epochs": 10,
+    "learning_rate": 0.001,
+    "fine_tune_learning_rate": 1e-05,
+    "dropout": 0.3,
+    "num_classes": 5,
+    "weak_class_f1_threshold": 0.8
+  },
+  "epochsCompleted": 20,
+  "bestEpoch": 20,
+  "bestValidationLoss": 0.14342300593852997,
+  "testAccuracy": 0.9461979866027832,
+  "testLoss": 0.14804048836231232,
+  "macroF1": 0.9388751584740737,
+  "macroPrecision": 0.9347204375259274,
+  "macroRecall": 0.9442658159341782,
+  "weightedF1": 0.9463267868126728,
+  "perClassMetrics": {
+    "Healthy": {
+      "precision": 0.9222689075630253,
+      "recall": 0.9669603524229075,
+      "f1-score": 0.9440860215053763,
+      "support": 454.0
+    },
+    "Rice Blast": {
+      "precision": 0.8695652173913043,
+      "recall": 0.9523809523809523,
+      "f1-score": 0.9090909090909091,
+      "support": 63.0
+    },
+    "Tomato Early Blight": {
+      "precision": 0.9387755102040817,
+      "recall": 0.92,
+      "f1-score": 0.9292929292929293,
+      "support": 150.0
+    },
+    "Tomato Late Blight": {
+      "precision": 0.9714285714285714,
+      "recall": 0.9543859649122807,
+      "f1-score": 0.9628318584070796,
+      "support": 285.0
+    },
+    "Wheat Rust": {
+      "precision": 0.9715639810426541,
+      "recall": 0.9276018099547512,
+      "f1-score": 0.9490740740740741,
+      "support": 442.0
+    }
+  }
+}

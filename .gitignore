@@ -1,0 +1,88 @@
+# === OS Junk ===
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# === IDEs & Editors (Eclipse / STS / IntelliJ / VS Code) ===
+.metadata/
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# === Node.js / Vite Frontend ===
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# === Java / Maven ===
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+.mvn/wrapper/maven-wrapper.jar
+
+# === Python / AI Service ===
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.installed.cfg
+*.egg
+build/
+
+# === Large AI Datasets (Excluded from GitHub; kept locally) ===
+**/dataset/raw/
+**/dataset/processed/
+
+# === Trained AI Model & Evaluation Artifacts (Keep in Git) ===
+!BackEnd/disease-ai-service/models/
+!BackEnd/disease-ai-service/models/model.keras
+!BackEnd/disease-ai-service/models/model_metadata.json
+!BackEnd/disease-ai-service/evaluation/
+!BackEnd/disease-ai-service/evaluation/*
+
+# === Runtime Logs & Process Tracking ===
+logs/
+*.log
+*.pid
+pids.txt
+
+# === Local Databases ===
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+
+# === Environment Variables & Secrets ===
+.env
+.env.*
+!.env.example
+application-local.*
+*.pem
+*.key

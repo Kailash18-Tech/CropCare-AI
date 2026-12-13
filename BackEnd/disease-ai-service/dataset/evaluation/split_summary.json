@@ -1,0 +1,13 @@
+{
+  "total": 9291,
+  "train": 6503,
+  "val": 1394,
+  "test": 1394,
+  "classes": {
+    "Rice Blast": 420,
+    "Healthy": 3028,
+    "Wheat Rust": 2942,
+    "Tomato Early Blight": 1000,
+    "Tomato Late Blight": 1901
+  }
+}

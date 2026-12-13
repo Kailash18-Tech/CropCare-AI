@@ -1,0 +1,35 @@
+{
+  "Tomato___Early_blight": "Tomato Early Blight",
+  "Tomato_Early_Blight": "Tomato Early Blight",
+  "Tomato_Early_blight": "Tomato Early Blight",
+  "Early_Blight": "Tomato Early Blight",
+  "Tomato Early Blight": "Tomato Early Blight",
+  "tomato early blight": "Tomato Early Blight",
+
+  "Tomato___Late_blight": "Tomato Late Blight",
+  "Tomato_Late_Blight": "Tomato Late Blight",
+  "Tomato_Late_blight": "Tomato Late Blight",
+  "Late_Blight": "Tomato Late Blight",
+  "Tomato Late Blight": "Tomato Late Blight",
+  "tomato late blight": "Tomato Late Blight",
+
+  "Rice_Blast": "Rice Blast",
+  "RiceBlast": "Rice Blast",
+  "Rice Blast": "Rice Blast",
+  "rice blast": "Rice Blast",
+  "leaf_blast": "Rice Blast",
+  "Leaf_Blast": "Rice Blast",
+  "Leaf Blast": "Rice Blast",
+
+  "Wheat_Rust": "Wheat Rust",
+  "WheatRust": "Wheat Rust",
+  "Wheat Rust": "Wheat Rust",
+  "wheat rust": "Wheat Rust",
+
+  "Healthy": "Healthy",
+  "healthy": "Healthy",
+  "Tomato___healthy": "Healthy",
+  "Tomato_healthy": "Healthy",
+  "Rice___healthy": "Healthy",
+  "Wheat___healthy": "Healthy"
+}
