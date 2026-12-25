@@ -29,7 +29,7 @@ public class DataSeeder implements CommandLineRunner {
         try {
             if (!userRepository.existsByEmail(email)) {
                 // Fetch userId from auth-service's USER_CREDENTIALS table
-                String sql = "SELECT user_id FROM user_credentials WHERE email = ?";
+                String sql = "SELECT user_id FROM USER_CREDENTIALS WHERE email = ?";
                 Long authUserId = jdbcTemplate.queryForObject(sql, Long.class, email);
 
                 if (authUserId != null) {
