@@ -8,7 +8,6 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
-import jakarta.persistence.SequenceGenerator;
 import jakarta.persistence.Table;
 
 import java.time.LocalDateTime;
@@ -17,18 +16,10 @@ import java.time.LocalDateTime;
 @Table(name = "LAND")
 public class Land {
 
-    @Id
-    @GeneratedValue(
-        strategy = GenerationType.SEQUENCE,
-        generator = "land_seq_generator"
-    )
-    @SequenceGenerator(
-        name = "land_seq_generator",
-        sequenceName = "LAND_SEQ",
-        allocationSize = 1
-    )
-    @Column(name = "LAND_ID")
-    private Long landId;
+	@Id
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
+	@Column(name = "LAND_ID")
+	private Long landId;
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "FARMER_ID", nullable = false)
