@@ -7,7 +7,6 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
-import jakarta.persistence.SequenceGenerator;
 import jakarta.persistence.Table;
 
 @Entity
@@ -15,15 +14,7 @@ import jakarta.persistence.Table;
 public class SchemeBookmark {
 
     @Id
-    @GeneratedValue(
-            strategy = GenerationType.SEQUENCE,
-            generator = "scheme_bookmark_seq"
-    )
-    @SequenceGenerator(
-            name = "scheme_bookmark_seq",
-            sequenceName = "SCHEME_BOOKMARK_SEQ",
-            allocationSize = 1
-    )
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "BOOKMARK_ID")
     private Long bookmarkId;
 

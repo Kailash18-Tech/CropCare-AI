@@ -10,7 +10,6 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.PrePersist;
 import jakarta.persistence.PreUpdate;
-import jakarta.persistence.SequenceGenerator;
 import jakarta.persistence.Table;
 
 @Entity
@@ -18,15 +17,7 @@ import jakarta.persistence.Table;
 public class GovernmentScheme {
 
     @Id
-    @GeneratedValue(
-            strategy = GenerationType.SEQUENCE,
-            generator = "scheme_seq"
-    )
-    @SequenceGenerator(
-            name = "scheme_seq",
-            sequenceName = "SCHEME_SEQ",
-            allocationSize = 1
-    )
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "SCHEME_ID")
     private Long schemeId;
 
