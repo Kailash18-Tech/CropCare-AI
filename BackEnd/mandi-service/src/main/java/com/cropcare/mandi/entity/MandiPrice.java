@@ -4,7 +4,7 @@ import jakarta.persistence.*;
 import java.time.LocalDate;
 
 @Entity
-@Table(name = "mandi_prices")
+@Table(name = "MANDI_PRICES")
 public class MandiPrice {
 
     @Id
@@ -12,7 +12,7 @@ public class MandiPrice {
     private Long id;
 
     @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "market_id", nullable = false)
+    @JoinColumn(name = "MARKET_ID", nullable = false)
     private MandiMarket market;
 
     @Column(nullable = false)

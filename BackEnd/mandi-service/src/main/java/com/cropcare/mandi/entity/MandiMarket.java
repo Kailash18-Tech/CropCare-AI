@@ -4,7 +4,7 @@ import jakarta.persistence.*;
 import java.util.List;
 
 @Entity
-@Table(name = "mandi_markets")
+@Table(name = "MANDI_MARKETS")
 public class MandiMarket {
 
     @Id
