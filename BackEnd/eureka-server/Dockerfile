@@ -15,6 +15,6 @@ COPY src ./src
 
 RUN ./mvnw clean package -DskipTests
 
-EXPOSE 8761
+EXPOSE 10000
 
 CMD ["sh", "-c", "java -Dserver.port=${PORT:-8761} -jar target/*.jar"]
