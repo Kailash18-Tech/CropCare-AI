@@ -63,6 +63,12 @@ public class AuthenticationFilter implements GlobalFilter, Ordered {
                 String userId = claims.get("userId").toString();
                 String role = claims.get("role").toString();
 
+                if (request.getURI().getPath().startsWith("/api/auth/admin/")
+                        && !"ADMIN".equalsIgnoreCase(role)) {
+                    exchange.getResponse().setStatusCode(HttpStatus.FORBIDDEN);
+                    return exchange.getResponse().setComplete();
+                }
+
                 ServerHttpRequest modifiedRequest = exchange.getRequest().mutate()
                         .header("X-User-Id", userId)
                         .header("X-User-Role", role)

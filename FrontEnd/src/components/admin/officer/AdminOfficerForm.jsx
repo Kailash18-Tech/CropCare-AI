@@ -91,8 +91,8 @@ const AdminOfficerForm = ({ onAddOfficer, onClose }) => {
     setIsSubmitting(true);
 
     try {
-      // 1. Create credential in auth-service
-      const authRes = await api.post("/auth/register", {
+      // 1. Create credential in auth-service (admin-protected endpoint)
+      const authRes = await api.post("/auth/admin/users", {
         email: formData.email.trim(),
         password: formData.password,
         role: "OFFICER"

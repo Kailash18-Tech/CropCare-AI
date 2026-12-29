@@ -169,6 +169,35 @@ public class AuthController {
     // ADMIN ACTIONS
     // ==========================================
 
+    @PostMapping("/admin/users")
+    public ResponseEntity<Map<String, Object>> createPrivilegedUser(
+            @Valid
+            @RequestBody
+            RegisterRequest request) {
+
+        UserCredential user =
+                authService.createPrivilegedUser(
+                        request
+                );
+
+        Map<String, Object> response =
+                new HashMap<>();
+
+        response.put(
+                "message",
+                "Registration successful"
+        );
+
+        response.put(
+                "userId",
+                user.getUserId()
+        );
+
+        return ResponseEntity
+                .status(HttpStatus.CREATED)
+                .body(response);
+    }
+
     @DeleteMapping("/admin/users/{userId}")
     public ResponseEntity<String> deleteUserCredential(@PathVariable Long userId) {
         authService.deleteUserCredential(userId);

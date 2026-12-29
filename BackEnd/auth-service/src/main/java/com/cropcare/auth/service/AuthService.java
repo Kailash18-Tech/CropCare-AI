@@ -5,6 +5,7 @@ import com.cropcare.auth.dto.LoginResponse;
 import com.cropcare.auth.dto.RegisterRequest;
 
 import com.cropcare.auth.entity.AccountStatus;
+import com.cropcare.auth.entity.Role;
 import com.cropcare.auth.entity.UserCredential;
 
 import com.cropcare.auth.exception.AuthException;
@@ -77,7 +78,7 @@ public class AuthService {
 
 
         user.setRole(
-                request.getRole()
+                Role.FARMER
         );
 
 
@@ -85,6 +86,48 @@ public class AuthService {
                 AccountStatus.ACTIVE
         );
 
+
+        return userRepository.save(user);
+    }
+
+
+    public UserCredential createPrivilegedUser(
+            RegisterRequest request) {
+
+        Role role = request.getRole();
+        if (role != Role.ADMIN && role != Role.OFFICER) {
+            throw new IllegalArgumentException(
+                    "Only ADMIN or OFFICER roles are allowed for this endpoint"
+            );
+        }
+
+        String email =
+                request.getEmail()
+                        .trim()
+                        .toLowerCase();
+
+        if (userRepository.existsByEmail(email)) {
+            throw new AuthException(
+                    "Email is already registered"
+            );
+        }
+
+        UserCredential user =
+                new UserCredential();
+
+        user.setEmail(email);
+
+        user.setPassword(
+                passwordEncoder.encode(
+                        request.getPassword()
+                )
+        );
+
+        user.setRole(role);
+
+        user.setStatus(
+                AccountStatus.ACTIVE
+        );
 
         return userRepository.save(user);
     }
